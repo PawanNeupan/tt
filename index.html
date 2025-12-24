@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel & Tourism</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-lg">
+    <div class="container mx-auto flex justify-between items-center p-4">
+      <div class="text-2xl font-bold text-blue-600">TravelCo</div>
+      <ul class="flex space-x-6">
+        <li><a href="#home" class="hover:text-blue-600">Home</a></li>
+        <li><a href="#services" class="hover:text-blue-600">Services</a></li>
+        <li><a href="#destinations" class="hover:text-blue-600">Destinations</a></li>
+        <li><a href="#contact" class="hover:text-blue-600">Contact</a></li>
+        <li><a href="#login" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Login</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="bg-[url('https://source.unsplash.com/1600x600/?travel,beach')] bg-cover bg-center h-[600px] flex items-center justify-center">
+    <div class="bg-black bg-opacity-50 p-8 rounded text-center text-white">
+      <h1 class="text-4xl md:text-6xl font-bold mb-4">Explore the World with Us</h1>
+      <p class="text-lg md:text-2xl mb-6">Your adventure starts here</p>
+      <a href="#destinations" class="bg-blue-600 px-6 py-3 rounded text-lg hover:bg-blue-700">View Destinations</a>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-16 bg-gray-100">
+    <div class="container mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-12">Our Services</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white p-6 rounded shadow hover:shadow-lg transition">
+          <img src="https://source.unsplash.com/400x300/?flight" alt="Flights" class="rounded mb-4">
+          <h3 class="text-xl font-semibold mb-2">Flight Booking</h3>
+          <p>Book your flights to any destination with best prices and offers.</p>
+        </div>
+        <div class="bg-white p-6 rounded shadow hover:shadow-lg transition">
+          <img src="https://source.unsplash.com/400x300/?hotel" alt="Hotels" class="rounded mb-4">
+          <h3 class="text-xl font-semibold mb-2">Hotel Booking</h3>
+          <p>Find comfortable hotels at affordable prices for your stay.</p>
+        </div>
+        <div class="bg-white p-6 rounded shadow hover:shadow-lg transition">
+          <img src="https://source.unsplash.com/400x300/?tour" alt="Tours" class="rounded mb-4">
+          <h3 class="text-xl font-semibold mb-2">Guided Tours</h3>
+          <p>Experience guided tours to explore new places with experts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Destinations Section -->
+  <section id="destinations" class="py-16 bg-white">
+    <div class="container mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-12">Popular Destinations</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="relative group">
+          <img src="https://source.unsplash.com/400x300/?paris" alt="Paris" class="rounded w-full">
+          <div class="absolute inset-0 bg-black bg-opacity-50 opacity-0 group-hover:opacity-100 flex items-center justify-center text-white text-xl font-semibold transition">Paris</div>
+        </div>
+        <div class="relative group">
+          <img src="https://source.unsplash.com/400x300/?maldives" alt="Maldives" class="rounded w-full">
+          <div class="absolute inset-0 bg-black bg-opacity-50 opacity-0 group-hover:opacity-100 flex items-center justify-center text-white text-xl font-semibold transition">Maldives</div>
+        </div>
+        <div class="relative group">
+          <img src="https://source.unsplash.com/400x300/?tokyo" alt="Tokyo" class="rounded w-full">
+          <div class="absolute inset-0 bg-black bg-opacity-50 opacity-0 group-hover:opacity-100 flex items-center justify-center text-white text-xl font-semibold transition">Tokyo</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-16 bg-gray-100">
+    <div class="container mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-8">Contact Us</h2>
+      <form class="max-w-xl mx-auto bg-white p-8 rounded shadow">
+        <input type="text" placeholder="Name" class="w-full p-3 mb-4 border rounded">
+        <input type="email" placeholder="Email" class="w-full p-3 mb-4 border rounded">
+        <textarea placeholder="Message" class="w-full p-3 mb-4 border rounded"></textarea>
+        <button type="submit" class="bg-blue-600 text-white px-6 py-3 rounded hover:bg-blue-700">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white py-6 mt-12 shadow-inner">
+    <div class="container mx-auto text-center text-gray-600">
+      &copy; 2025 TravelCo. All rights reserved.
+    </div>
+  </footer>
+
+</body>
+</html>
